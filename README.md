@@ -5,7 +5,8 @@ A **free, 10-minute runnable lab**. It shows the one thing nobody checks about A
 No install, no packages, no account. Just Node 20+.
 
 ```bash
-git clone <this repo> && cd <this repo>
+git clone https://github.com/chernevnikolay86-wq/ai-test-verification-lab.git
+cd ai-test-verification-lab
 node run-lab.js all
 ```
 
@@ -47,6 +48,19 @@ Open `src/order-pricing.js` (the flawed candidate) and `test/verification-tests.
 
 > **Scope, honestly:** this is a didactic simulator with **declared** defects. It proves the *method* catches faults; it is not a claim about any real product, and no assertion is made that a particular AI model wrote the flawed candidate.
 
+## Keep going — free written guides
+
+The same method, written up problem by problem, free and no sign-up:
+**[aitestinginpractice.com](https://aitestinginpractice.com/)** — a new guide every day.
+
+Good next reads after this lab:
+
+- [Real bug or model failure? How to tell the difference](https://aitestinginpractice.com/articles/real-bug-or-model-failure/) — the question this lab is built around
+- [Codex or Claude wrote my tests — how do I actually trust them?](https://aitestinginpractice.com/articles/trust-ai-generated-tests/) — mutation testing, in prose
+- [Mutation testing for AI-generated code: a practical CI setup](https://aitestinginpractice.com/articles/mutation-testing-ai-generated-code-ci-setup/) — turning the lab's gate into a real pipeline
+- [From experienced tester to AI testing: the roadmap, in order](https://aitestinginpractice.com/articles/experienced-tester-ai-testing-roadmap/) — what to learn, and in what order
+- [All guides](https://aitestinginpractice.com/articles/) — LLM testing, evals, RAG, prompt injection, CI gates
+
 ## Get the full thing — $19
 
 This lab is chapter one of **AI-Assisted Software Testing in Practice** — the verification-first field guide + runnable agent kit for QA engineers who use AI:
@@ -62,8 +76,7 @@ This lab is chapter one of **AI-Assisted Software Testing in Practice** — the 
 
 **→ Full bundle (PDF + EPUB + 4 labs + builder) on Gumroad ($19): https://nikolaychernev.gumroad.com/l/ai-testing-in-practice**
 
-*By N. Chernev, Lead Test Engineer — from an automotive and embedded software-testing background. Aligned with ISTQB CT-
-GenAI and ISO/IEC/IEEE 29119 (alignment is not endorsement).*
+*By N. Chernev, Lead Test Engineer — from an automotive and embedded software-testing background. Aligned with ISTQB CT-GenAI and ISO/IEC/IEEE 29119 (alignment is not endorsement).*
 
 ## License
 
