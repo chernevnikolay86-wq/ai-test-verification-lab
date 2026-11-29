@@ -51,7 +51,7 @@ Open `src/order-pricing.js` (the flawed candidate) and `test/verification-tests.
 ## Keep going — free written guides
 
 The same method, written up problem by problem, free and no sign-up:
-**[aitestinginpractice.com](https://aitestinginpractice.com/)** — a new guide every day.
+**[aitestinginpractice.com](https://aitestinginpractice.com/)**.
 
 Good next reads after this lab:
 
